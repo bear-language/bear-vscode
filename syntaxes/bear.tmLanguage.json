@@ -82,7 +82,7 @@
         {
           "comment": "Storage class / mutability / visibility - bearStorageClass (var is NOT here; it's bearSpecial)",
           "name": "storage.modifier.bear",
-          "match": "\\b(mut|static|extern|compt|hid|pub)\\b"
+          "match": "\\b(mut|static|extern|compt|hid|pub|export)\\b"
         },
         {
           "comment": "bearSpecial keyword",
