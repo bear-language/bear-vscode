@@ -127,7 +127,7 @@
         {
           "comment": "Remaining keywords - bearKeyword (includes typeof and decay, which are highlighted as keywords in the vim source)",
           "name": "keyword.other.bear",
-          "match": "\\b(mod|use|fn|mt|dt|requires|has|is|move|as|self|Self|typeof|decay)\\b"
+          "match": "\\b(mod|use|fn|mt|dt|requires|has|is|move|as|self|Self|typeof|decay|struct_apply_generic)\\b"
         }
       ]
     },
