@@ -110,9 +110,9 @@
           "match": "\\b(while|for|in)\\b"
         },
         {
-          "comment": "bearMacro - only alignas",
+          "comment": "bearMacro",
           "name": "keyword.other.macro.bear",
-          "match": "\\b(alignas)\\b"
+          "match": "\\b(alignas|maybe_zero_sized)\\b"
         },
         {
           "comment": "Boolean and null literals - bearBoolean",
