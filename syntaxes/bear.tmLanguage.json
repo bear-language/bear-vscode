@@ -146,8 +146,7 @@
           "name": "keyword.other.special.bear",
           "match": "=>"
         },
-        { "name": "keyword.operator.bear", "match": ">>>=" },
-        { "name": "keyword.operator.bear", "match": "(<<=|>>=|>>>|\\.\\.\\.=)" },
+        { "name": "keyword.operator.bear", "match": "(<<=|>>=|\\.\\.\\.=)" },
         { "name": "keyword.operator.bear", "match": "(\\+\\+|--|\\.\\.\\.)" },
         { "name": "keyword.operator.bear", "match": "(\\.\\.|<<|>>|>=|<=|==|!=|\\+=|-=|\\*=|/=|%=|&=|\\^=|\\|\\||&&)" },
         { "name": "keyword.operator.bear", "match": "[+\\-*/%=&|!<>^~]" }
