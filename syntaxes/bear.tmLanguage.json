@@ -119,7 +119,7 @@
         },
         {
           "name": "keyword.control.conditional.bear",
-          "match": "\\b(if|else|match)\\b"
+          "match": "\\b(if|else|match|try|or_return)\\b"
         },
         {
           "name": "keyword.control.loop.bear",
